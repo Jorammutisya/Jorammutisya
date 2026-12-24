@@ -14,11 +14,11 @@ What I Build;
 
 Current Projects;
 
-   smp-tracker: Daily performance tracker with ML-powered coaching
+     smp-tracker: Daily performance tracker with ML-powered coaching
 
-   api-dashboard: Multi-endpoint data dashboard with pandas reports
+     api-dashboard: Multi-endpoint data dashboard with pandas reports
 
-   browser-coach: Client-side AI coaching tool in JavaScript
+     browser-coach: Client-side AI coaching tool in JavaScript
 
 Stack
 
