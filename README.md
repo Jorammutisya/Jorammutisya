@@ -1,4 +1,4 @@
-JORAM MUSYOKI | Python Developer | Automation & AI Tools
+MUSYOKI JORAM | Python Developer | Automation & AI Tools
 
 Building practical tools that solve actual problems. Based in Nairobi, Kenya.
 
